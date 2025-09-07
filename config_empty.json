@@ -1,0 +1,16 @@
+{
+	"bot": {
+		"token": "",
+		"client_ID": ""
+	},
+	"guild": {
+		"ID": "",
+		"main_channel_ID": "",
+		"match_channels_category_ID": ""
+	},
+	"settings": {
+		"min_players": 10,
+		"maps": [],
+		"title": "Rainbow Six Siege - 10 Mans"
+	}
+}
